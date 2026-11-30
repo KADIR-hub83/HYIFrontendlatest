@@ -519,10 +519,10 @@ export const footerSections = {
 // },
 
 GCC: {
-  heading: "GCC",
+  heading: "Global Capability Center",
   links : [
      ["Technology & Engineering Center" , "/gcc/technology-engineering-center"],
-     ["BPS" , "/gcc/business-process-services"],
+     ["Business Process Services" , "/gcc/business-process-services"],
      ["GCC Strategy & Advisory" , "/gcc/strategy-advisory"],
      ["Entity Setup & Expansion Support" , "/gcc/entity-setup-expansion"],
      ["Agile Talent And Workforce Solution" , "/gcc/managed-talent-pool"],
@@ -563,7 +563,9 @@ GCC: {
         ["Product Designer", "/hire/product-designer"],
         ["Hire Finance Consultant" , "/hire/hire-finance-consultant"],
         ["Hire CXO" , "/hire/hire-cxo"],
-        ["Build Your Team" , "/hire/build-your-team"]
+        ["Build Your Team" , "/hire/build-your-team"],
+        ["Talent Resources", "/talent/resource"],
+        ["Talent Support", "/talent/support"],
     ]
   },
 
@@ -595,12 +597,12 @@ GCC: {
 export const footer = {
   dynamicLinks: [
     "HireTalent",
-      "ForTalents",
+      // "ForTalents",
     "ForCompanies",
     "IntegrateAI",
-    "TechnologySolutions",
+    // "TechnologySolutions",
       "GCC",
-    "CyberSecurity",
+    // "CyberSecurity",
 
     //  "AIMastery",
    
