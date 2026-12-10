@@ -471,18 +471,23 @@ export default function Header() {
             {headerData.nav[5].title}
           </HeaderLinks> */}
           {/* Resources */}
-      <HeaderLinks
-            navItems={headerData.nav[6]}
-            gapBetweendropDown="gap-0"
-            relativeCSS="left-[0]"
-            css="
-              w-[440px]
-       
-              overflow-visible
-            "
-          >
-            {headerData.nav[6].title}
-          </HeaderLinks>
+     
+{/* Resources */}
+<HeaderLinks
+  navItems={headerData.nav[6]}
+  gapBetweendropDown="gap-4"
+  gridColumn="grid-cols-3"
+  relativeCSS="left-[40px] -translate-x-1/2"
+  css="
+    w-[760px]
+    max-w-[calc(30vw-20px)]
+    max-h-[500px]
+    overflow-hidden
+  "
+>
+  {headerData.nav[6].title}
+</HeaderLinks>
+
         </section>
 
         {/* =========================================================

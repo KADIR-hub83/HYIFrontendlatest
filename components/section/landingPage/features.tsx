@@ -73,7 +73,7 @@ export default function Features() {
       </div>
 
       {/* Content */}
-      <div className="flex flex-col cursor-default mt-20 gap-8 ">
+      <div className="flex flex-col cursor-default mt-20 gap-8 max-lg:mt-0">
         <div className="flex flex-col items-center gap-5 lg:items-start">
           <span className="w-fit flex items-center text-sm font-semibold text-dark_mode-100 rounded-full bg-white/10 border border-white/5 px-2.5 py-1.5 gap-2.5">
             <Image
@@ -91,6 +91,9 @@ export default function Features() {
 
         {/* Animated Feature Block */}
      <div className="relative z-10 w-full min-h-[200px] lg:min-h-[320px]">
+            <div className="flex pointer-events-none absolute top-[90%] left-[53%] items-center justify-center z-0 transform -translate-x-1/2 -translate-y-1/2 lg:top-[75%] lg:left-[53%]">
+          <div className="h-[600px] w-[600px] md:h-[700px] md:w-[700px] rounded-full bg-[radial-gradient(circle,_rgba(184,0,227,0.4)_0%,_transparent_70%)] blur-3xl" />
+        </div>
           <AnimatePresence mode="wait" custom={direction}>
             <motion.div
               key={currentBlock._id}

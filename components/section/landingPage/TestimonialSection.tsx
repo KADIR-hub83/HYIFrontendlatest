@@ -348,6 +348,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Quote, Star } from "lucide-react";
+import Features from "./features";
 
 
 const testimonials = [
@@ -530,6 +531,12 @@ export default function TestimonialSection() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1450px] px-5 sm:px-10 lg:px-20">
+
+           
+ <div> 
+  
+  <Features />
+  </div>
         {/* =================================================
             HEADING + LIVE COUNTER
         ================================================= */}
