@@ -143,7 +143,7 @@ export default function WhoWeArePage() {
 {/* Talent Statistics */}
 <RealTimeDataProvider initialData={aboutStatsData}>
 
-  <div className="-mt-20 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-8 lg:gap-6 mb- max-md:mb-0">
+  <div className="-mt-20 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-8 lg:gap-6 mb-10 max-md:mb-0">
 
     <TalentsCard totalCount={aboutStatsData.totalCount} />
 
