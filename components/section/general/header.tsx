@@ -473,14 +473,15 @@ export default function Header() {
           {/* Resources */}
      
 {/* Resources */}
+{/* Resources */}
 <HeaderLinks
   navItems={headerData.nav[6]}
   gapBetweendropDown="gap-4"
-  gridColumn="grid-cols-3"
+  gridColumn="grid-cols-2"
   relativeCSS="left-[40px] -translate-x-1/2"
   css="
     w-[760px]
-    max-w-[calc(30vw-20px)]
+    max-w-[calc(100vw-80px)]
     max-h-[500px]
     overflow-hidden
   "

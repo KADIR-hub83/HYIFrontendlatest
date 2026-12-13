@@ -306,7 +306,7 @@ const LinkList = ({
   if (nestedHoverMenu) {
     return (
 <div className="w-full">
-  <ul className="grid grid-cols-2 gap-x-6 gap-y-1">
+ <ul className="grid w-fit grid-cols-[280px_280px] gap-x-6 gap-y-1">
           {links.map((link, index) => {
             const hasChildren =
               !!link.children?.length;

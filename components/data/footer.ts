@@ -587,7 +587,24 @@ GCC: {
       ["Escalation Policy", "/documents/escalation-policy"],
     ],
   },
+
+  Industries: {
+    heading: "Industries",
+    links: [
+      ["Healthcare & Life Science", "/industries/healthcare"],
+      ["FinTech", "/industries/finance"],
+      ["EdTecd", "/industries/retail"],
+      ["MedTech", "/industries/manufacturing"],
+      ["Agriculture", "/industries/education"],
+      ["AI & Automation", "/industries/transportation-logistics"],
+      ["Aerospace", "/industries/energy-utilities"],
+      ["Manufacturing", "/industries/telecommunications"],
+      ["Public Sector", "/industries/government-public-sector"],
+    ],
+  }
 } as const;
+
+
 
 // ==================================================
 // FOOTER CONFIGURATION
@@ -597,6 +614,7 @@ GCC: {
 export const footer = {
   dynamicLinks: [
     "HireTalent",
+    "Industries",
       // "ForTalents",
     "ForCompanies",
     "IntegrateAI",

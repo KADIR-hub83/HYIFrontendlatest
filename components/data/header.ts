@@ -2150,7 +2150,7 @@ export const headerData: HeaderDataProps = {
   // subMenu = ek hi box me 2 columns: left About Us, right Resources
   subMenu: [
     {
-  heading: "",
+  heading: "About Us",
       gridCol: "grid-cols-1",
       links: [
         { label: "Who We Are", href: "/about/who-we-are", text: "" },
@@ -2162,13 +2162,13 @@ export const headerData: HeaderDataProps = {
       ],
     },
     {
-    heading: "",
+    heading: "Resources",
       gridCol: "grid-cols-1",
       links: [
         // { label: "Leadership", href: "/leadership", text: "" },
         { label: "Investor", href: "/investor", text: "" },
-        { label: "Finance", href: "/finance", text: "" },
-        { label: "Client", href: "/client", text: "" },
+        // { label: "Finance", href: "/finance", text: "" },
+        // { label: "Client", href: "/client", text: "" },
         { label: "Career", href: "/career", text: "" },
         { label: "Media", href: "/media", text: "" },
         // { label: "Grievance and Compliances", href: "/documents/privacy-policy", text: "" },

@@ -468,6 +468,7 @@ import React from "react";
 import HeroExperience from "@/components/section/landingPage/heroExperience";
 import type { HeroTalent } from "@/components/shared/talentCard";
 import { PublicProfileAPI } from "@/lib/services/api";
+import { unstable_cache } from "next/cache";
 
 /**
  * HeroUserSlider (server component = data layer)
@@ -550,6 +551,20 @@ const DEMO_USERS: HeroTalent[] = [
   },
 ];
 
+
+const getCachedFeaturedUsers = unstable_cache(
+  async () => {
+    const response = await PublicProfileAPI.getFeaturedUsers();
+
+    return Array.isArray(response) ? response : [];
+  },
+  ["hyiai-home-featured-users-v1"],
+  {
+    revalidate: 300,
+  }
+);
+
+
 const MIN_VISIBLE_USERS = 16;
 const MAX_USERS = 16; // keeps the carousel light
 
@@ -557,8 +572,7 @@ export default async function HeroUserSlider() {
   let apiUsers: FeaturedUser[] = [];
 
   try {
-    const response = await PublicProfileAPI.getFeaturedUsers();
-    apiUsers = Array.isArray(response) ? response : [];
+    apiUsers = await getCachedFeaturedUsers();
   } catch (error) {
     console.error("Failed to load featured users:", error);
   }

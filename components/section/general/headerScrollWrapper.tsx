@@ -1,9 +1,7 @@
+
 "use client";
 
-import React, {
-  useEffect,
-  useState,
-} from "react";
+import React, { useEffect, useState } from "react";
 
 interface HeaderScrollWrapperProps {
   children: React.ReactNode;
@@ -12,36 +10,31 @@ interface HeaderScrollWrapperProps {
 export default function HeaderScrollWrapper({
   children,
 }: HeaderScrollWrapperProps) {
-  const [scrolled, setScrolled] =
-    useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
+      const nextScrolled = window.scrollY > 20;
+
+      setScrolled((previous) =>
+        previous === nextScrolled ? previous : nextScrolled
+      );
     };
 
     handleScroll();
 
-    window.addEventListener(
-      "scroll",
-      handleScroll,
-      {
-        passive: true,
-      }
-    );
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
+    });
 
     return () => {
-      window.removeEventListener(
-        "scroll",
-        handleScroll
-      );
+      window.removeEventListener("scroll", handleScroll);
     };
   }, []);
 
   return (
     <>
-      {/* Keeps the original header space */}
-      <div className=" w-full" />
+      <div className="w-full" />
 
       <header
         className={`
@@ -55,23 +48,21 @@ export default function HeaderScrollWrapper({
           px-8
           pb-3
           pt-3
-          transition-[background-color,box-shadow,border-color,backdrop-filter]
-          duration-300
+          transition-[background-color,box-shadow,border-color]
+          duration-200
           ${
             scrolled
               ? `
-               
+                border-b
                 border-white/10
                 bg-black/95
-                shadow-[0_10px_35px_rgba(0,0,0,0.55)]
-                backdrop-blur-xl
+                shadow-[0_10px_25px_rgba(0,0,0,0.35)]
               `
               : `
                 border-b
                 border-transparent
                 bg-transparent
                 shadow-none
-                backdrop-blur-none
               `
           }
         `}

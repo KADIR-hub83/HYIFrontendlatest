@@ -233,6 +233,9 @@ import ClientSection from "@/components/section/landingPage/clientSection";
 import TestimonialSection from "@/components/section/landingPage/TestimonialSection";
 import HeroExperience from "@/components/section/landingPage/heroExperience";
 
+// Home Page Cache
+export const revalidate = 3600;
+
 const Technologies = dynamic(
   () => import("@/components/section/general/technologies"),
 );

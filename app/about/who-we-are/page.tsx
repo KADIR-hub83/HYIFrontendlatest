@@ -141,7 +141,7 @@ export default function WhoWeArePage() {
 </div>
 
 {/* Talent Statistics */}
-<RealTimeDataProvider initialData={aboutStatsData}>
+{/* <RealTimeDataProvider initialData={aboutStatsData}>
 
   <div className="-mt-20 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-8 lg:gap-6 mb-10 max-md:mb-0">
 
@@ -153,7 +153,7 @@ export default function WhoWeArePage() {
       countryData={aboutStatsData.data.countryData}
     />
 
-  </div>
+  </div> */}
 
   {/* Monthly and Country Statistics */}
   {/* <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-10 lg:gap-6">
@@ -189,11 +189,11 @@ export default function WhoWeArePage() {
 
   </div> */}
 
-</RealTimeDataProvider>
+{/* </RealTimeDataProvider> */}
 
 
       {/* Intro */}
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid gap-6 lg:grid-cols-2 -mt-20 max-md:-mt-30">
         <Reveal from="left">
           <Card variant="glass" className="h-full">
             <Paras items={who.intro} />
