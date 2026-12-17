@@ -2173,7 +2173,7 @@ export const headerData: HeaderDataProps = {
         { label: "Media", href: "/media", text: "" },
         // { label: "Grievance and Compliances", href: "/documents/privacy-policy", text: "" },
         { label: "Help", href: "/help", text: "" },
-        { label: "Contact Us", href: "/contact-us/whats-on-your-mind", text: "" },
+        // { label: "Contact Us", href: "/contact-us/whats-on-your-mind", text: "" },
       ],
     },
   ],

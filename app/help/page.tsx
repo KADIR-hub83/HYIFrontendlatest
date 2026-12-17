@@ -114,13 +114,13 @@ const Page = () => {
     height={28}
   />
 
-  <h3 className="hyi-h3">HYI.AI Head Office</h3>
+  <h3 className="hyi-h3">HYI Global Presence</h3>
 
   {/* Office Address */}
-  <p className="hyi-p">
+  {/* <p className="hyi-p">
     2nd Floor, Second Cross, 80 Feet Road, K.R. Garden,
     Koramangala, Bengaluru, Karnataka, India – 560034.
-  </p>
+  </p> */}
 
   {/* General Enquiries */}
   <div className="flex gap-2 ">
