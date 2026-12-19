@@ -27,6 +27,12 @@ import testimonials_03 from "@/assets/landingPage/images/test-03.png";
 import testimonials_04 from "@/assets/landingPage/images/test-04.png";
 import testimonials_05 from "@/assets/landingPage/images/testimonials-05.png";
 import testimonials_06 from "@/assets/landingPage/images/test-05.png";
+import testimonials_07 from "@/assets/landingPage/images/testimonials-07.avif";
+import testimonials_08 from "@/assets/landingPage/images/testimonials-08.png";
+import testimonials_09 from "@/assets/landingPage/images/testimonials-09.png";
+import testimonials_10 from "@/assets/landingPage/images/testimonials-10.png";
+import testimonials_11 from "@/assets/landingPage/images/testimonials-11.png";
+import testimonials_12 from "@/assets/landingPage/images/testimonials-12.png";
 
 import python from "@/assets/landingPage/softwares/python.svg";
 import bitbucket from "@/assets/landingPage/softwares/bitbucket.svg";
@@ -313,42 +319,42 @@ export const testimonialsData = {
     },
     {
       _id: "user-07",
-      image: testimonials_01,
+      image: testimonials_07,
       name: "Alex Morgan",
       designation: "UI/UX Designer",
       text: "HYI.AI gave me opportunities to work on exciting digital projects. The collaborative environment helped me improve my design process and professional skills.",
     },
     {
       _id: "user-08",
-      image: testimonials_02,
+      image: testimonials_12,
       name: "Aisha Khan",
       designation: "AI/ML Engineer",
       text: "The opportunity to work on practical AI and machine learning projects helped me strengthen my technical knowledge and gain valuable industry exposure.",
     },
     {
       _id: "user-09",
-      image: testimonials_03,
+      image: testimonials_10,
       name: "Ethan Parker",
       designation: "Cloud Engineer",
       text: "The structured project allocation and professional support made it easier to focus on delivering quality work and developing my cloud engineering expertise.",
     },
     {
       _id: "user-10",
-      image: testimonials_04,
+      image: testimonials_09,
       name: "Sophia Martin",
       designation: "Digital Marketing Specialist",
       text: "HYI.AI connected me with opportunities that aligned with my expertise. The experience helped me collaborate with different teams and expand my professional network.",
     },
     {
       _id: "user-11",
-      image: testimonials_05,
+      image: testimonials_11,
       name: "Aditya Verma",
       designation: "Backend Developer",
       text: "The technical challenges and collaborative projects helped me become more confident in backend development and building scalable applications.",
     },
     {
       _id: "user-12",
-      image: testimonials_06,
+      image: testimonials_08,
       name: "Daniel Scott",
       designation: "Project Manager",
       text: "The professional coordination and clear communication made project collaboration smoother. HYI.AI provided an environment focused on learning and growth.",

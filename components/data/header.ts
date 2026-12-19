@@ -404,7 +404,7 @@ export const headerData: HeaderDataProps = {
 
    {
   value: "technology-solutions",
-  title: "Technology Solutions",
+  title: "Our Solutions",
   heading: "Technology Solutions",
   paragraph:
     "Modern technology solutions designed to transform operations, improve efficiency and accelerate business growth.",

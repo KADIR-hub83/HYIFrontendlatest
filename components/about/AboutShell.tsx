@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import { ABOUT_PAGES } from "@/components/data/aboutContent";
 import Card from "./Card";
-import Cursor from "./Cursor";
+// import Cursor from "./Cursor";
 import Magnetic from "./Magnetic";
 import Reveal from "./Reveal";
 import SplitHeading from "./Splitheading";
@@ -75,8 +75,8 @@ export default function AboutShell({
 
   return (
     <main ref={root} className="hyi-bg">
-      <div ref={bar} className="hyi-progress" />
-      <Cursor />
+      {/* <div ref={bar} className="hyi-progress" /> */}
+      {/* <Cursor /> */}
       <div className="hyi-grid" />
       <span className="hyi-orb a" style={orb(45, -0.1)} />
       <span className="hyi-orb b" style={orb(-60, -0.16)} />
