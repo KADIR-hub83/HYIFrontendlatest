@@ -88,17 +88,17 @@ const Page = () => {
   For any compliance-related questions or to raise a support ticket,
   please contact our compliance team at{" "}
   <a
-    href="mailto:grievance@hyi.ai"
+    href="mailto:grievance@hyi.co.in"
     className="hyi-blue"
   >
-    grievance@hyi.ai
+    grievance@hyi.co.in
   </a>{" "}
   and for payment disputes{" "}
   <a
-    href="mailto:nodal@hyi.ai"
+    href="mailto:nodal@hyi.co.in"
     className="hyi-blue"
   >
-    nodal@hyi.ai
+    nodal@hyi.co.in
   </a>
 </p>
           </Card>
@@ -127,18 +127,18 @@ const Page = () => {
     <p className="hyi-p font-medium">General Enquiries</p>
 
     <a
-      href="mailto:info@hyi.ai"
+      href="mailto:info@hyi.co.in"
       className="hyi-p hyi-blue"
     >
-      info@hyi.ai
+      info@hyi.co.in
     </a>
 
     <a
-      href="mailto:support@hyi.ai"
+      href="mailto:support@hyi.co.in"
       className="hyi-p hyi-blue flex"
     >
 
-      support@hyi.ai
+      support@hyi.co.in
     </a>
   </div>
 
@@ -182,10 +182,10 @@ const Page = () => {
               <div className="flex items-center gap-2 hyi-p text-nowrap">
   <Mail size={16} />
   <a
-    href="mailto:payout@hyi.ai"
+    href="mailto:payout@hyi.co.in"
     className="hyi-blue hover:opacity-80 transition-opacity"
   >
-    payout@hyi.ai
+    payout@hyi.co.in
   </a>
 </div>
                 </div>
@@ -203,10 +203,10 @@ const Page = () => {
              <div className="flex items-center gap-2 hyi-p text-nowrap">
   <Mail size={16} />
   <a
-    href="mailto:billing@hyi.ai"
+    href="mailto:billing@hyi.co.in"
     className="hyi-blue hover:opacity-80 transition-opacity"
   >
-    billing@hyi.ai
+    billing@hyi.co.in
   </a>
 </div>
                 </div>
@@ -230,10 +230,10 @@ const Page = () => {
           <p className="hyi-p">
   For sales inquiries or to connect with our sales team, email us at{" "}
   <a
-    href="mailto:business@hyi.ai"
+    href="mailto:business@hyi.co.in"
     className="hyi-blue hover:opacity-80 transition-opacity"
   >
-    business@hyi.ai
+    business@hyi.co.in
   </a>
 </p>
             <p className="hyi-p">
@@ -255,10 +255,10 @@ const Page = () => {
           <p className="hyi-p">
   Are you interested in joining our remote team? Contact us at{" "}
   <a
-    href="mailto:recruitment@hyi.ai"
+    href="mailto:recruitment@hyi.co.in"
     className="hyi-blue hover:opacity-80 transition-opacity"
   >
-    recruitment@hyi.ai
+    recruitment@hyi.co.in
   </a>
 </p>
             <p className="hyi-p">
