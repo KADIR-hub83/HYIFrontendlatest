@@ -540,21 +540,25 @@ GCC: {
   Resources: {
     heading: "Resources",
     links: [
-      ["About HYI", "/about"],
+      ["Who We Are ","/about/who-we-are"],
+       ["Our Story ", "/about/our-story"],
+             ["Our Future" , "/about/our-future"],
+       ["Our Value" , "/about/our-values"],      
       // ["Leadership", "/leadership"],
       ["Investor", "/investor"],
+        ["Media", "/media"],
       // ["Finance", "/finance"],
       // ["Client", "/client"],
       // ["Case Study", "/case-studies"],
       ["Career", "/career"],
       ["Help", "/help"],
       // ["Blogs", "/blogs"],
-      ["Media", "/media"],
+    
       // ["Contact Us", "/contact-us/whats-on-your-mind"],
       ["Our Expert", "/talk-to-our-expert"],
-      ["Who We Are ","/about/who-we-are"],
-      ["Our Story ", "/about/our-story"],
-      ["Our Future" , "/about/our-future"]
+      
+     
+
     ],
   },
   HireTalent: {

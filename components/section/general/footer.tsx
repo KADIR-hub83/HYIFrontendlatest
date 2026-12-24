@@ -240,7 +240,7 @@ import CustomWrapper from "@/components/shared/customWrapper";
 import { footer, footerSections } from "@/components/data/footer";
 
 // Image/Icon Imports
-import Logo from "@/assets/shared/logo.svg";
+import Logo from "../../../public/hyi.svg";
 import facebook from "@/assets/footer/facebook.svg";
 import instagram from "@/assets/footer/instagram.svg";
 import linkedin from "@/assets/footer/linkedin.svg";
@@ -264,7 +264,7 @@ export default function Footer() {
           to="to-100%"
         />
 
-        <div className="flex w-full flex-col gap-4 py-5 md:gap-8 md:pb-10 md:pt-6">
+        <div className="flex w-full flex-col gap-4 py-5 md:gap-8 md:pb-5 md:pt-6">
           <section className="grid w-full grid-cols-7 gap-x-4 gap-y-6 md:grid-cols-4 md:gap-6  lg:grid-cols-4">
             {footer.dynamicLinks.map((key, index) => {
               const section = footerSections[key];
@@ -308,7 +308,7 @@ export default function Footer() {
           ========================================================= */}
           <section>
             <CustomSeparator
-              margin_Y="my-3"
+              margin_Y="my-"
               from="from-0%"
               to="to-100%"
             />
@@ -319,12 +319,13 @@ export default function Footer() {
                 <Image
                   src={Logo}
                   alt="HYI.AI Logo"
+                   className="w-[40px] h-auto"
                 />
               </div>
 
               {/* Copyright */}
               <p className="cursor-default text-sm font-normal text-dark_mode-100">
-                © {new Date().getFullYear()} HYI.AI All rights reserved.
+               © {new Date().getFullYear()}-{new Date().getFullYear() + 1} Hire Too Infotech Private Limited (HYI)
               </p>
 
               {/* Social Links */}
