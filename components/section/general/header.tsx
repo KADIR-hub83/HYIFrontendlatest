@@ -365,7 +365,7 @@ import type { ComponentProps } from "react";
 import { headerData } from "@/components/data/header";
 
 // Image Imports
-import logo from "@/assets/shared/logo.svg";
+import logo from "../../../public/hyi.svg";
 
 type MobileNavProps = ComponentProps<typeof MobileNav>;
 
@@ -391,7 +391,7 @@ export default function Header() {
       src={logo}
       alt="HYI.AI Logo"
       priority
-      className="w-[80px] h-auto"
+      className="w-[40px] h-auto"
     />
   </Link>
 </section>

@@ -552,6 +552,9 @@ GCC: {
       ["Media", "/media"],
       // ["Contact Us", "/contact-us/whats-on-your-mind"],
       ["Our Expert", "/talk-to-our-expert"],
+      ["Who We Are ","/about/who-we-are"],
+      ["Our Story ", "/about/our-story"],
+      ["Our Future" , "/about/our-future"]
     ],
   },
   HireTalent: {
