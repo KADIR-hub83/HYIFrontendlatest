@@ -29,7 +29,7 @@ export default function ProjectTrackingPage() {
       />
       <ImageGradientSection
         title="Live Visibility Across the Project Lifecycle"
-        text="HYI.AI’s project tracking tool delivers continuous, real-time updates across all stages of your project. Whether it’s resource allocation, task completion, or performance metrics, everything is updated live, giving you a single source of truth for your operations."
+        text="HYI’s project tracking tool delivers continuous, real-time updates across all stages of your project. Whether it’s resource allocation, task completion, or performance metrics, everything is updated live, giving you a single source of truth for your operations."
         image={visibility}
       />
       <CustomWrapper padding="px-4 py-0 md:py-0">
@@ -38,7 +38,7 @@ export default function ProjectTrackingPage() {
             <div className="w-full flex flex-col gap-2.5 md:w-9/12">
               <h2 className="hyi-h2">AI-Powered Decision-Making Engine</h2>
               <p className="hyi-p">
-                Work smarter, not harder. Using predictive algorithms, HYI.AI
+                Work smarter, not harder. Using predictive algorithms, HYI
                 analyzes trends, flags risks, and provides recommendations to
                 optimize delivery. Whether you&apos;re managing a distributed
                 tech team or a high-stakes product sprint, the AI assists you in
@@ -73,7 +73,7 @@ export default function ProjectTrackingPage() {
               <h2 className="hyi-h2">Automation for Complex Workflows</h2>
               <p className="hyi-p">
                 Let AI handle the routine so your team can focus on impact.
-                HYI.AI reduces operational load with automated task updates,
+                HYI reduces operational load with automated task updates,
                 status reporting, and follow-ups. From setting reminders to
                 generating reports, our AI tracks the details so your team stays
                 aligned and productive.

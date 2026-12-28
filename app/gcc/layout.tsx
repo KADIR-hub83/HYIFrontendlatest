@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Global Capability Center (GCC) & Offshore Teams | HYI.AI",
+  title: "Global Capability Center (GCC) & Offshore Teams | HYI",
   description:
-    "HYI.AI builds and manages Global Capability Centers to help enterprises scale with offshore teams, drive innovation, and reduce operational costs.",
+    "HYI builds and manages Global Capability Centers to help enterprises scale with offshore teams, drive innovation, and reduce operational costs.",
 };
 
 export default function GCCLayout({

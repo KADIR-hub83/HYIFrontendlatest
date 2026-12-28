@@ -44,10 +44,15 @@ export default function HeroSection() {
               Our HYI.AI Team
             </span>
           </h1>
-          <div className="text-dark_mode-300 text-base text-center max-w-sm sm:max-w-md md:max-w-xl lg:max-w-3xl px-4 mb-2">
-            We would love to learn more about you. Please share your CV to
-            hr@hyi.ai
-          </div>
+        <div className="text-dark_mode-300 text-base text-center max-w-sm sm:max-w-md md:max-w-xl lg:max-w-3xl px-4 mb-2">
+  We would love to learn more about you. Please share your CV to{" "}
+  <a
+    href="mailto:recruitment@hyi.co.in"
+    className="hyi-blue  transition-colors"
+  >
+    recruitment@hyi.co.in
+  </a>
+</div>
           <div className="text-dark_mode-100 text-base font-semibold flex flex-wrap items-center gap-6 mb-2">
             <span className="inline-flex items-center gap-2">
               <Image src={Verified} alt="verified" className="w-5 h-5" />

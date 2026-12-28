@@ -32,7 +32,7 @@ import TalentsCard from "@/components/about/talentsCountCard";
 import RealTimeDataProvider from "@/components/about/RealTimeDataProvider";
 import Technologies from "@/components/section/general/technologies";
 
-export const metadata = { title: "Who We Are | HYI.AI" };
+export const metadata = { title: "Who We Are | HYI" };
 
 const stats = [
   { to: 150, suffix: "+", format: true, label: "countries, regions, and territories" },

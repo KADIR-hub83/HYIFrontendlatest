@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "HYI.AI IPR Policy - Protecting Intellectual Property & User Rights",
+  title: "HYI IPR Policy - Protecting Intellectual Property & User Rights",
   description:
-    "Learn about HYI.AI's approach to intellectual property, including platform asset ownership, user content rights and reporting infringements.",
+    "Learn about HYI's approach to intellectual property, including platform asset ownership, user content rights and reporting infringements.",
 };
 
 export default function Layout({

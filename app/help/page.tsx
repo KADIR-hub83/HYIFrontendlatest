@@ -70,7 +70,7 @@ const Page = () => {
 
       {/* CONTENT */}
       <CustomWrapper divStyle=" flex flex-col gap-3">
-        <h2 className="hyi-h2 text-center mb-7">Get help with HYI.AI</h2>
+        <h2 className="hyi-h2 text-center mb-7">Get help with HYI</h2>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
           {/* Card 1  */}
@@ -109,7 +109,7 @@ const Page = () => {
   <Image
     className="hidden md:block"
     src={star}
-    alt="HYI.AI"
+    alt="HYI"
     width={28}
     height={28}
   />
@@ -251,7 +251,7 @@ const Page = () => {
               height={28}
             />
 
-            <h3 className="hyi-h3">Work at HYI.AI</h3>
+            <h3 className="hyi-h3">Work at HYI</h3>
           <p className="hyi-p">
   Are you interested in joining our remote team? Contact us at{" "}
   <a

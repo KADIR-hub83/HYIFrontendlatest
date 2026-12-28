@@ -47,7 +47,7 @@ export default function IPRPolicyPage() {
                   Hire Yoo Infotech Private Limited
                 </span>{" "}
                 (&quot;Hire Yoo&quot;, &quot;we&quot;, &quot;us&quot;, or
-                &quot;our&quot;) also known as HYI.AI (Virtual Assistance). It
+                &quot;our&quot;) also known as HYI (Virtual Assistance). It
                 applies to all users of the Platform, including but not limited
                 to talents, freelancers, clients, guests, and any third parties
                 who interact with, contribute to, or utilize the services and
@@ -163,7 +163,7 @@ export default function IPRPolicyPage() {
                 the Platform IP, and users shall not reproduce,
                 reverse-engineer, modify, distribute, or create derivative works
                 from any part of the Platform IP without express written
-                permission from HYI.AI.
+                permission from HYI.
               </p>
               <p className="document-p">
                 Any unauthorized use, reproduction, or distribution of Platform
@@ -181,7 +181,7 @@ export default function IPRPolicyPage() {
                 other materials (&quot;User Content&quot;). You retain ownership
                 of any original content you post. However, by submitting such
                 content on our Platform, you grant{" "}
-                <span className="font-semibold">HYI.AI</span> a limited,
+                <span className="font-semibold">HYI</span> a limited,
                 non-exclusive, royalty-free, worldwide license to use, display,
                 store, distribute, and reformat your content solely for purposes
                 related to the functioning and promotion of the Platform.
@@ -317,7 +317,7 @@ export default function IPRPolicyPage() {
               <p className="document-p">
                 All logos, service marks, and trademarks displayed on the
                 Platform are either owned by{" "}
-                <span className="font-semibold">HYI.AI</span> or their
+                <span className="font-semibold">HYI</span> or their
                 respective owners. Use of any trademark without written
                 permission is strictly prohibited.
               </p>

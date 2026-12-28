@@ -78,7 +78,7 @@
 //                 Certificate URL:
 //               </strong>
 //               <span>
-//                 https://cert.hyi.ai/certificate/GS-DSC-2025-0423-PK
+//                 https://cert.HYI/certificate/GS-DSC-2025-0423-PK
 //               </span>
 //             </div>
 //           </section>
@@ -288,7 +288,7 @@
 //       {/* PAGE HEADER */}
 //       <div className="mx-auto mb-8 max-w-[1280px]">
 //         <div className="mb-2 inline-flex rounded-full border border-purple-200 bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-[2px] text-purple-700">
-//           HYI.AI Certificate Generator
+//           HYI Certificate Generator
 //         </div>
 
 //         <h1 className="text-3xl font-extrabold tracking-tight text-[#25105f] md:text-4xl">
@@ -1042,7 +1042,7 @@
 //           <div className="mx-auto max-w-[1100px]">
 //             <div className="mb-5 text-center">
 //               <div className="mb-2 inline-flex rounded-full border border-purple-200 bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-[2px] text-purple-700">
-//                 HYI.AI Certificate Generator
+//                 HYI Certificate Generator
 //               </div>
 //               <h1 className="text-3xl font-extrabold tracking-tight text-[#25105f]">
 //                 {editingId ? "Edit Certificate" : "Generate Certificate"}
@@ -1705,7 +1705,7 @@ export default function CertificatePage() {
           <div className="mx-auto max-w-[1100px]">
             <div className="mb-5 text-center">
               <div className="mb-2 inline-flex rounded-full border border-purple-200 bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-[2px] text-purple-700">
-                HYI.AI Certificate Generator
+                HYI Certificate Generator
               </div>
               <h1 className="text-3xl font-extrabold tracking-tight text-[#25105f]">
                 {editingId ? "Edit Certificate" : "Generate Certificate"}

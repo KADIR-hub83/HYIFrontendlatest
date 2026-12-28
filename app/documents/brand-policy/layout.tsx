@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Brand Policy | HYI.AI - Guidelines for Brand Use & Representation",
+  title: "Brand Policy | HYI - Guidelines for Brand Use & Representation",
   description:
-    "Understand how to correctly use HYI.AI'ss brand, logo and visual assets across all platforms and media.",
+    "Understand how to correctly use HYI'ss brand, logo and visual assets across all platforms and media.",
 };
 
 export default function Layout({

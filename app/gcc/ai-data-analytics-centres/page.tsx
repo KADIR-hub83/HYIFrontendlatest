@@ -589,7 +589,7 @@ export default function AIDataAnalyticsCentresPage() {
             <p className="mx-auto mt-3 max-w-[850px] hyi-p">
               Build an enterprise intelligence engine that transforms connected
               data into predictive insights, AI-powered decisions and scalable
-              business outcomes. HYI.AI combines data engineering, advanced
+              business outcomes. HYI combines data engineering, advanced
               analytics, machine learning and generative AI within one
               integrated Global Capability Center.
             </p>
@@ -706,7 +706,7 @@ export default function AIDataAnalyticsCentresPage() {
               </h2>
 
               <p className="mt-3 max-w-[550px] hyi-p">
-                HYI.AI connects data engineering, analytics, machine learning
+                HYI connects data engineering, analytics, machine learning
                 and generative AI into a single intelligence pipeline — moving
                 information from ingestion to enterprise decision-making.
               </p>

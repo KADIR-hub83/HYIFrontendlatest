@@ -5,7 +5,7 @@ import ScrollText from "@/components/about/Scrolltext";
 import Timeline from "@/components/about/TimeLine";
 import { story } from "@/components/data/aboutContent";
 
-export const metadata = { title: "Our Story | HYI.AI" };
+export const metadata = { title: "Our Story | HYI" };
 
 export default function OurStoryPage() {
   return (

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title:
     "HYI : Virtual Assistance | GenAI |Technology Solutions | Cybersecurity",
   description:
-    "HYI.AI is a Virtual Assistant Platform for Startups and Entrepreneur Offering Virtual  Engineers, Startup Mentors and Co-Founders For Seamless Team Scaling.",
+    "HYI is a Virtual Assistant Platform for Startups and Entrepreneur Offering Virtual  Engineers, Startup Mentors and Co-Founders For Seamless Team Scaling.",
 };
 
 export default function RootLayout({
@@ -29,35 +29,35 @@ export default function RootLayout({
     <html lang="en">
       <Head>
         <title>
-          HYI.AI - Hire Virtual Assistance, Freelance & Work From Anywhere,
+          HYI - Hire Virtual Assistance, Freelance & Work From Anywhere,
           GenAI
         </title>
         <meta name="description" content="" />
 
         <meta
           property="og:title"
-          content="HYI.AI - Hire Virtual Assistance, Freelance & Work From Anywhere, GenAI"
+          content="HYI - Hire Virtual Assistance, Freelance & Work From Anywhere, GenAI"
         />
         <meta
           property="og:description"
-          content="HYI.AI is a Virtual Assistant Platform for Startups and Entrepreneur Offering Virtual Engineers, Startup Mentors and Co-Founders For Seamless Team Scaling."
+          content="HYI is a Virtual Assistant Platform for Startups and Entrepreneur Offering Virtual Engineers, Startup Mentors and Co-Founders For Seamless Team Scaling."
         />
         <meta
           property="og:image"
           content="https://www.hyi.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FFeature-Image.d17762ab.png&w=640&q=75"
         />
         <meta property="og:url" content="https://www.hyi.co.in/" />
-        <meta property="og:site_name" content="Hyi.ai" />
+        <meta property="og:site_name" content="Hyi" />
         <meta property="og:type" content="website" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="HYI.AI - Hire Virtual Assistance, Freelance & Work From Anywhere, GenAI"
+          content="HYI - Hire Virtual Assistance, Freelance & Work From Anywhere, GenAI"
         />
         <meta
           name="twitter:description"
-          content="HYI.AI is a Virtual Assistant Platform for Startups and Entrepreneur Offering Virtual Engineers, Startup Mentors and Co-Founders For Seamless Team Scaling.
+          content="HYI is a Virtual Assistant Platform for Startups and Entrepreneur Offering Virtual Engineers, Startup Mentors and Co-Founders For Seamless Team Scaling.
 "
         />
         <meta

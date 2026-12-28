@@ -6,7 +6,7 @@ import Reveal from "@/components/about/Reveal";
 import StickySplit from "@/components/about/Stickysplit";
 import { future } from "@/components/data/aboutContent";
 
-export const metadata = { title: "Our Future | HYI.AI" };
+export const metadata = { title: "Our Future | HYI" };
 
 export default function OurFuturePage() {
   return (

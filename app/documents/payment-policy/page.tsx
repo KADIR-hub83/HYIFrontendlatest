@@ -36,7 +36,7 @@ export default function page() {
                 This Payout Settlement Policy outlines the procedures and
                 conditions governing payouts and settlements by Hire Yoo
                 Infotech Private Limited (&#34;Hire Yoo,&#34; &#34;we,&#34;
-                &#34;our,&#34; or &#34;us&#34;) also known as HYI.AI (Virtual
+                &#34;our,&#34; or &#34;us&#34;) also known as HYI (Virtual
                 Assistance). It applies to all users of our website and mobile
                 applications (the &#34;Platform&#34;), including both job
                 Talents (&#34;Users&#34;) and companies/employers
@@ -155,12 +155,12 @@ export default function page() {
               </ul>
               <p className="document-p">
                 Users are required to provide accurate and complete
-                banking/payment details to facilitate timely settlement. HYI.AI
+                banking/payment details to facilitate timely settlement. HYI
                 is not responsible for delays or failed transactions due to
                 incorrect or outdated information.
                 <br />
                 <span className="font-semibold">Note:</span> Any payment made to
-                HYI.AI would be done via Razorpay.
+                HYI would be done via Razorpay.
               </p>
             </div>
 
@@ -197,7 +197,7 @@ export default function page() {
                   payout method.
                 </li>
                 <li>
-                  Any outstanding dues or charges owed to HYI.AI will be
+                  Any outstanding dues or charges owed to HYI will be
                   deducted before settlement.
                 </li>
               </ul>
@@ -240,7 +240,7 @@ export default function page() {
             <div className="flex flex-col gap-1.5">
               <h2 className="document-h2">8. Termination and Forfeiture</h2>
               <p className="document-p">
-                HYI.AI reserves the right to withhold or forfeit payouts if:
+                HYI reserves the right to withhold or forfeit payouts if:
               </p>
               <ul className="document-ul">
                 <li>Terms & Conditions are violated</li>

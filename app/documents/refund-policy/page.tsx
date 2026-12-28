@@ -36,7 +36,7 @@ export default function page() {
               <p className="document-p">
                 This Refund Policy applies to all paid services offered by Hire
                 Yoo Infotech Private Limited (&#34;Hire Yoo,&#34; &#34;we,&#34;
-                &#34;our,&#34; or &#34;us&#34;) also known as HYI.AI (Virtual
+                &#34;our,&#34; or &#34;us&#34;) also known as HYI (Virtual
                 Assistance) via our website and mobile applications
                 (collectively, the &#34;Platform&#34;). It outlines the terms
                 and conditions under which refunds may be granted to our users,

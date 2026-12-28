@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | HYI.AI",
+  title: "Privacy Policy | HYI",
   description:
-    "HYI.AI Privacy Policy ensures transparency and data protection for all users.",
+    "HYI Privacy Policy ensures transparency and data protection for all users.",
 };
 
 export default function PrivacyPolicyLayout({

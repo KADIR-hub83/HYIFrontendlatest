@@ -9,48 +9,48 @@ export async function generateMetadata({
 
   switch (designation) {
     case "CXOs":
-      title = "Hire CXOs - Virtual CFO, CMO, CTO and more | HYI.AI";
+      title = "Hire CXOs - Virtual CFO, CMO, CTO and more | HYI";
       description =
-        "Hire CXOs with HYI.AI - including Chief Marketing Officers, Virtual CFO Services India, freelance CTOs, CFOs, and more. Scalable executive hiring made easy.";
+        "Hire CXOs with HYI - including Chief Marketing Officers, Virtual CFO Services India, freelance CTOs, CFOs, and more. Scalable executive hiring made easy.";
       break;
     case "Business-Analyst":
-      title = "Hire Business Analysts - Freelance & Remote | HYI.AI";
+      title = "Hire Business Analysts - Freelance & Remote | HYI";
       description =
-        "Hire a skilled business analyst for your team. Explore freelance business analyst jobs and connect with top remote talent through HYI.AI's global network.";
+        "Hire a skilled business analyst for your team. Explore freelance business analyst jobs and connect with top remote talent through HYI's global network.";
       break;
     case "Research-Analyst":
-      title = "Hire Freelance Research Analysts at HYI.AI";
+      title = "Hire Freelance Research Analysts at HYI";
       description =
-        "Find expert freelance research analysts or explore top research analyst jobs. HYI.AI connects companies with data-driven analysts for flexible remote roles.";
+        "Find expert freelance research analysts or explore top research analyst jobs. HYI connects companies with data-driven analysts for flexible remote roles.";
       break;
     case "Mentor":
-      title = "Hire Virtual Mentors for Startups & Teams | HYI.AI";
+      title = "Hire Virtual Mentors for Startups & Teams | HYI";
       description =
-        "Hire a mentor for your startup, team, or career growth. HYI.AI offers access to top virtual mentors across domains for guidance, strategy, and scaling success.";
+        "Hire a mentor for your startup, team, or career growth. HYI offers access to top virtual mentors across domains for guidance, strategy, and scaling success.";
       break;
     case "Developer":
-      title = "Hire Developers - Remote & Freelance Talent | HYI.AI";
+      title = "Hire Developers - Remote & Freelance Talent | HYI";
       description =
-        "Hire top developers for your projects. HYI.AI connects you with expert freelance developers and remote development teams to scale your tech efficiently.";
+        "Hire top developers for your projects. HYI connects you with expert freelance developers and remote development teams to scale your tech efficiently.";
       break;
     case "Project-Manager":
-      title = "Hire Project Managers - Remote, Freelance & Virtual | HYI.AI";
+      title = "Hire Project Managers - Remote, Freelance & Virtual | HYI";
       description =
-        "Hire experienced project managers for remote, freelance, or virtual roles. HYI.AI connects you with top talent to lead and deliver your projects globally.";
+        "Hire experienced project managers for remote, freelance, or virtual roles. HYI connects you with top talent to lead and deliver your projects globally.";
       break;
     case "Software-Architect":
-      title = "Hire Software Architects - Freelance & Remote | HYI.AI";
+      title = "Hire Software Architects - Freelance & Remote | HYI";
       description =
-        "Hire expert software architects to design scalable systems. HYI.AI connects you with top freelance software architects for remote and project-based roles.";
+        "Hire expert software architects to design scalable systems. HYI connects you with top freelance software architects for remote and project-based roles.";
       break;
     case "Team-Lead":
-      title = "Find Virtual Team Leaders for Remote Jobs | HYI.AI";
+      title = "Find Virtual Team Leaders for Remote Jobs | HYI";
       description =
-        "Looking to hire a team leader? HYI.AI offers access to top virtual and freelance team leaders ready to manage remote teams and deliver strong outcomes.";
+        "Looking to hire a team leader? HYI offers access to top virtual and freelance team leaders ready to manage remote teams and deliver strong outcomes.";
       break;
     default:
-      title = `Hire ${designation} for Remote Jobs | HYI.AI`;
-      description = `Explore ${designation}'s team on HYI.AI.`;
+      title = `Hire ${designation} for Remote Jobs | HYI`;
+      description = `Explore ${designation}'s team on HYI.`;
   }
 
   return {

@@ -43,7 +43,7 @@ export default function TermsAndConditionsPage() {
                 and use of the website, mobile applications, and services
                 (collectively, the &#34;Platform&#34;) provided by Hire Yoo
                 Infotech Private Limited (&#34;Hire Yoo,&#34; &#34;we,&#34;
-                &#34;our,&#34; or &#34;us&#34;) also known as HYI.AI (Virtual
+                &#34;our,&#34; or &#34;us&#34;) also known as HYI (Virtual
                 Assistance). These Terms constitute a legally binding agreement
                 between you and the Company.
               </p>
@@ -117,7 +117,7 @@ export default function TermsAndConditionsPage() {
             <div className="flex flex-col gap-1.5">
               <h2 className="document-h2">4. Services Provided </h2>
               <p className="document-p">
-                HYI.AI offers a digital platform facilitating the connection
+                HYI offers a digital platform facilitating the connection
                 between job talents and employers. Services include job posting,
                 resume submission, messaging tools, and job-matching algorithms.
               </p>
@@ -150,7 +150,7 @@ export default function TermsAndConditionsPage() {
                 (&#34;User Content&#34;).
               </p>
               <p className="document-p">
-                By submitting or uploading User Content, you grant HYI.AI a
+                By submitting or uploading User Content, you grant HYI a
                 non-exclusive, worldwide, royalty-free, sublicensable, and
                 transferable license to use, store, reproduce, modify, adapt,
                 publish, translate, distribute, display, and perform such
@@ -175,7 +175,7 @@ export default function TermsAndConditionsPage() {
               <p className="document-p">
                 You agree to provide accurate billing and payment information
                 and authorize us to charge your selected payment method for the
-                relevant fees. HYI.AI is not responsible for errors,
+                relevant fees. HYI is not responsible for errors,
                 interruptions, or delays caused by third-party payment
                 processors.
               </p>
@@ -191,7 +191,7 @@ export default function TermsAndConditionsPage() {
                 Except for User Content, all content and materials available on
                 the Platform-including but not limited to text, software, code,
                 design elements, graphics, logos, audio files, and
-                trademarks-are the exclusive property of HYI.AI or its licensors
+                trademarks-are the exclusive property of HYI or its licensors
                 and are protected by intellectual property laws.
               </p>
               <p className="document-p">
@@ -237,7 +237,7 @@ export default function TermsAndConditionsPage() {
             <div className="flex flex-col gap-1.5">
               <h2 className="document-h2">11. Limitation of Liability</h2>
               <p className="document-p">
-                To the maximum extent permitted by applicable law, HYI.AI and
+                To the maximum extent permitted by applicable law, HYI and
                 its affiliates shall not be liable for any indirect, incidental,
                 special, consequential, or punitive damages, including but not
                 limited to loss of profits, data, business opportunities, or

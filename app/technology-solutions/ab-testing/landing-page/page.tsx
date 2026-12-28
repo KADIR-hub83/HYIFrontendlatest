@@ -17,7 +17,7 @@ import type { Metadata } from "next";
 import LandingPageABTestingClient from "@/components/section/technology-solutions/ab-testing/landing-page/Landingpageabtestingclient";
 
 export const metadata: Metadata = {
-  title: "Landing Page A/B Testing | HYI.AI",
+  title: "Landing Page A/B Testing | HYI",
   description:
     "Controlled landing page experiments run properly: evidence-backed hypotheses, sample sizes calculated before launch, and read-outs that report the confidence interval rather than a flattering number.",
   keywords: [
@@ -27,19 +27,19 @@ export const metadata: Metadata = {
     "experimentation programme",
     "statistical significance calculator",
     "sample size calculator",
-    "HYI.AI",
+    "HYI",
   ],
   openGraph: {
-    title: "Landing Page A/B Testing | HYI.AI",
+    title: "Landing Page A/B Testing | HYI",
     description:
       "We run the test, read the numbers honestly, and ship the winner. First result inside 21 days.",
     type: "website",
-    url: "https://hyi.ai/technology-solutions/ab-testing/landing-page",
-    siteName: "HYI.AI",
+    url: "https://HYI/technology-solutions/ab-testing/landing-page",
+    siteName: "HYI",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Landing Page A/B Testing | HYI.AI",
+    title: "Landing Page A/B Testing | HYI",
     description:
       "Evidence-backed landing page experiments, with the confidence interval reported every time.",
   },

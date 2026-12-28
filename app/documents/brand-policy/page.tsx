@@ -58,7 +58,7 @@ export default function BrandPolicyPage() {
                   Hire Yoo Infotech Private Limited
                 </span>{" "}
                 (&quot;Hire Yoo&quot;, &quot;we&quot;, &quot;us&quot;, or
-                &quot;our&quot;) also known as HYI.AI (Virtual Assistance) and
+                &quot;our&quot;) also known as HYI (Virtual Assistance) and
                 are protected by international copyright, trademark, and
                 intellectual property laws.
               </p>
@@ -144,7 +144,7 @@ export default function BrandPolicyPage() {
               <p className="document-p">
                 To request a copy of our Brand Guidelines, or to get specific
                 usage permissions, please contact:{" "}
-                <span className="text-brand-600">support@hyi.ai. </span>
+                <span className="text-brand-600">support@HYI. </span>
               </p>
             </div>
             <div className="flex flex-col gap-1.5">
@@ -153,8 +153,8 @@ export default function BrandPolicyPage() {
                 We take brand misuse seriously. If you find any unauthorized or
                 improper use of our Brand Assets, or if someone is falsely
                 representing themselves as affiliated with{" "}
-                <span className="font-semibold">HYI.AI</span>, please report it
-                to: <span className="text-brand-600">grievance@hyi.ai </span>
+                <span className="font-semibold">HYI</span>, please report it
+                to: <span className="text-brand-600">grievance@HYI </span>
               </p>
               <p className="document-p">
                 We reserve the right to take legal action, including issuing
@@ -185,19 +185,19 @@ export default function BrandPolicyPage() {
               <p className="document-p">
                 Email us at:{" "}
                 <a
-                  href="mailto:support@hyi.ai"
+                  href="mailto:support@HYI"
                   className="text-brand-600 hover:underline"
                 >
-                  support@hyi.ai
+                  support@HYI
                 </a>
               </p>
               <p className="document-p">
                 Visit us at: :{" "}
                 <a
-                  href="https://hyi.ai/"
+                  href="https://HYI/"
                   className="text-brand-600 hover:underline"
                 >
-                  https://hyi.ai/
+                  https://HYI/
                 </a>
               </p>
             </div>

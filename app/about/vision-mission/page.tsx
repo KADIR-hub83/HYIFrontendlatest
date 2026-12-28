@@ -6,7 +6,7 @@ import ScrollText from "@/components/about/Scrolltext";
 import SplitHeading from "@/components/about/Splitheading";
 import { vm } from "@/components/data/aboutContent";
 
-export const metadata = { title: "Vision & Mission | HYI.AI" };
+export const metadata = { title: "Vision & Mission | HYI" };
 
 export default function VisionMissionPage() {
   return (

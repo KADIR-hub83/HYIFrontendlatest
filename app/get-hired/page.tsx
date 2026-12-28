@@ -49,7 +49,7 @@ export default function GetHired() {
               <h1 className="text-white font-semibold text-2xl md:text-xl lg:text-3xl text-center leading-tight">
                 Accelerate{" "}
                 <span className="text-brand-600">
-                  Your Career With HYI.AI
+                  Your Career With HYI
                 </span>
               </h1>
 

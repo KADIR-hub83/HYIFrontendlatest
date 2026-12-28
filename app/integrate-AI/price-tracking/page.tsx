@@ -30,7 +30,7 @@ export default function KPIPage() {
       />
       <ImageGradientSection
         title="What is AI-Powered Price Tracking?"
-        text="At HYI.AI, we leverage cutting-edge AI to simplify and optimize talent selection. Our Price Tracking system intelligently monitors estimated hourly rates and performance benchmarks, helping you identify talent that delivers the best value. Whether you're scaling fast or working within budget constraints, this system ensures smarter, cost-effective hiring."
+        text="At HYI, we leverage cutting-edge AI to simplify and optimize talent selection. Our Price Tracking system intelligently monitors estimated hourly rates and performance benchmarks, helping you identify talent that delivers the best value. Whether you're scaling fast or working within budget constraints, this system ensures smarter, cost-effective hiring."
         image={priceTracking}
       />
       <div className="relative w-full flex items-center justify-center overflow-hidden">
@@ -107,7 +107,7 @@ export default function KPIPage() {
                 Transparent Decision-Making & Cost Control
               </h2>
               <p className="hyi-p">
-                HYI.AI’s price tracking empowers your hiring team with clarity
+                HYI’s price tracking empowers your hiring team with clarity
                 and control. You gain full visibility into estimated vs. actual
                 costs, allowing for smarter forecasting and financial planning.
                 This leads to fewer surprises, better ROI, and stronger

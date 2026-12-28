@@ -72,7 +72,7 @@ export default function LoginPage() {
       <section className="relative hidden h-full overflow-hidden  lg:block">
         <img
           src={IMAGE_SRC}
-          alt="HYI.AI certificate"
+          alt="HYI certificate"
           className="absolute inset-0 h-full w-full object-cover object-center"
           draggable={false}
         />
@@ -167,7 +167,7 @@ export default function LoginPage() {
 
             {showHelp && (
               <p className="mt-3 rounded-lg border border-purple-100 bg-purple-50 px-4 py-2.5 text-center text-sm text-purple-800">
-                Please contact the HYI.AI administrator to reset your password.
+                Please contact the HYI administrator to reset your password.
               </p>
             )}
 
@@ -215,7 +215,7 @@ export default function LoginPage() {
             <span>•</span>
             <a href={PRIVACY_URL} className="hover:text-[#6b4fd8]">Privacy Policy</a>
           </div>
-          <p className="mt-2 text-sm text-gray-500">© {new Date().getFullYear()} HYI.AI Private Limited.</p>
+          <p className="mt-2 text-sm text-gray-500">© {new Date().getFullYear()} HYI Private Limited.</p>
         </div>
       </section>
 

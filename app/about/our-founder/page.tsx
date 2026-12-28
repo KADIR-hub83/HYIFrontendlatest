@@ -9,7 +9,7 @@ import ScrollText from "@/components/about/Scrolltext";
 import SplitHeading from "@/components/about/Splitheading";
 import { founder } from "@/components/data/aboutContent";
 
-export const metadata = { title: "Our Founder | HYI.AI" };
+export const metadata = { title: "Our Founder | HYI" };
 
 export default function OurFounderPage() {
   return (
@@ -66,7 +66,7 @@ export default function OurFounderPage() {
           <Reveal>
             <Card variant="glass">
               <p className="hyi-eyebrow mb-3">HYI Founder</p>
-              <h2 className="hyi-h2 hyi-white mb-2">The Vision Behind <span className="hyi-blue">HYI.AI</span></h2>
+              <h2 className="hyi-h2 hyi-white mb-2">The Vision Behind <span className="hyi-blue">HYI</span></h2>
               <h3 className="hyi-h3 hyi-blue mb-6">Yakub Sheikh | Entrepreneur</h3>
               <Paras items={founder.vision} short />
             </Card>
@@ -85,7 +85,7 @@ export default function OurFounderPage() {
               <div className="relative pt-10">
                 <ScrollText text={`“${founder.quote}”`} className="hyi-h3 hyi-white italic !leading-relaxed" />
                 <p className="hyi-h3 hyi-white mt-6">— Yakub Sheikh</p>
-                <p className="hyi-p !text-white/80">Founder, HYI.AI</p>
+                <p className="hyi-p !text-white/80">Founder, HYI</p>
               </div>
             </Card>
           </Reveal>

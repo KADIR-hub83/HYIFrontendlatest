@@ -39,7 +39,7 @@ export default async function AGITraining() {
         <h2 className="hyi-h2 text-center z-10">Our Course Pricing</h2>
         <div className="w-full flex justify-center items-center mb-2 z-10">
           <p className="hyi-p text-center mb-2 md:max-w-[60%] z-10">
-            At HYI.AI, we go beyond the ordinary by delivering innovative
+            At HYI, we go beyond the ordinary by delivering innovative
             solutions, personalized experiences, and unparalleled support,
             ensuring your business achieves lasting success in a competitive
             landscape.
@@ -67,11 +67,11 @@ export default async function AGITraining() {
           <div className="space-y-3">
             <p className="hyi-p text-center">
               For investor inquiries, partnership discussions, or to learn more
-              about HYI.AI&apos;s growth opportunities,
+              about HYI&apos;s growth opportunities,
               <br />
               <span className="flex flex-col sm:flex-row justify-center gap-1">
                 <span>
-                  Email us: <b>agi@hyi.ai</b>
+                  Email us: <b>agi@hyi.co.in</b>
                 </span>
                 <span>or</span>
                 <span>

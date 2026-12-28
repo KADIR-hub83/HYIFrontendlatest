@@ -37,7 +37,7 @@ export default function page() {
                 This Escalation Policy outlines the formal process for users of
                 Hire Yoo Infotech Private Limited (&#34;Hire Yoo,&#34;
                 &#34;we,&#34; &#34;our,&#34; or &#34;us&#34;) also known as
-                HYI.AI (Virtual Assistance) to raise and resolve issues that
+                HYI (Virtual Assistance) to raise and resolve issues that
                 remain unresolved through regular support channels. It applies
                 to all users of our website and mobile applications (the
                 &#34;Platform&#34;), including Talents and companies/employers.

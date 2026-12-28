@@ -90,7 +90,7 @@ export default async function Page({
 
               <div className="mt-6 rounded-2xl border border-white/10 bg-white/5 p-5">
                 <p className="text-white/90 font-medium">
-                  Know more about HYI.AI?
+                  Know more about HYI?
                 </p>
                 <Link
                   href="/talk-to-our-expert"

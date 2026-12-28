@@ -38,7 +38,7 @@ export default function page() {
                 cancelling services or subscriptions on the platform operated by
                 Hire Yoo Infotech Private Limited (&#34;Hire Yoo,&#34;
                 &#34;we,&#34; &#34;our,&#34; or &#34;us&#34;) also known as
-                HYI.AI (Virtual Assistance). This Policy applies to all users of
+                HYI (Virtual Assistance). This Policy applies to all users of
                 our website and mobile applications (collectively, the
                 &#34;Platform&#34;), including individual job seekers or
                 freelancers (&#34;Talents&#34;) and business clients or
@@ -125,7 +125,7 @@ export default function page() {
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <h2 className="document-h2">5. Cancellation by HYI.AI</h2>
+              <h2 className="document-h2">5. Cancellation by HYI</h2>
               <p className="document-p">
                 We reserve the right to cancel or suspend your access to the
                 Platform or any services:

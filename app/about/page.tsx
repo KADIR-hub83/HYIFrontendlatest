@@ -240,7 +240,7 @@ function Hero() {
         {/* the ONE h1 of the page, keyword-rich for SEO */}
         <h1 id="about-title" className="mt-6">
           {[
-            ["About HYI.AI:","", "hyi-white"],
+            ["About HYI:","", "hyi-white"],
             ["The world’s talent,", "hyi-white"],
             ["on demand.", "hyi-blue"],
           ].map(([line, cls], i) => (
@@ -269,7 +269,7 @@ function Hero() {
           </div>
           <div>
             <p className="hyi-p">
-              HYI.AI is a global talent marketplace and technology partner for startups, enterprises and scaling
+              HYI is a global talent marketplace and technology partner for startups, enterprises and scaling
               companies, founded in 2017.
             </p>
             <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-2">
@@ -304,7 +304,7 @@ function Stats() {
     { n: 24, s: "/7", l: "On-demand talent access" },
   ];
   return (
-    <section aria-label="HYI.AI at a glance" className={`relative bg-black pb-0 ${sec}`}>
+    <section aria-label="HYI at a glance" className={`relative bg-black pb-0 ${sec}`}>
       <div className={`${wrap} grid gap-4 sm:grid-cols-2 lg:grid-cols-4`}>
         {items.map((x, i) => (
           <Box key={x.l} tone={i % 2 === 0 ? "neu" : "clay"} delay={i * 0.08} className="justify-between">
@@ -385,7 +385,7 @@ function Story() {
               <span className="hyi-white">This is our story.</span>
               <span className="block hyi-blue">And we are still writing it.</span>
             </h2>
-            <p className="hyi-p mt-4 max-w-[400px]">HYI.AI – Connecting People, Technology, and Opportunities.</p>
+            <p className="hyi-p mt-4 max-w-[400px]">HYI – Connecting People, Technology, and Opportunities.</p>
             <div className="mt-8 hidden h-48 w-1 overflow-hidden rounded-full bg-white/10 lg:block">
               <motion.div
                 style={{ scaleY: scrollYProgress, originY: 0 }}
@@ -514,7 +514,7 @@ function Founder() {
                 <motion.div style={{ y }} className="absolute -inset-8">
                   <Image
                     src="/images/yakub-sheikh.jpg"
-                    alt="Yakub Sheikh, entrepreneur and founder of HYI.AI"
+                    alt="Yakub Sheikh, entrepreneur and founder of HYI"
                     fill
                     sizes="(max-width:1024px) 90vw, 400px"
                     className="object-cover"
@@ -544,7 +544,7 @@ function Founder() {
               className="hyi-h1 mt-4 text-[36px] font-medium leading-[1.06] tracking-[-0.05em] md:text-[50px]"
             >
               <span className="hyi-white">The vision behind</span>
-              <span className="block hyi-blue">HYI.AI</span>
+              <span className="block hyi-blue">HYI</span>
             </h2>
             <p className="hyi-h3 hyi-white mt-4">Yakub Sheikh | Entrepreneur</p>
 
@@ -559,7 +559,7 @@ function Founder() {
                   <p className="hyi-h3 hyi-white leading-snug">“{founderQuote}”</p>
                   <footer className="mt-4">
                     <p className="hyi-white font-semibold">Yakub Sheikh</p>
-                    <p className="hyi-p">Entrepreneur, HYI.AI</p>
+                    <p className="hyi-p">Entrepreneur, HYI</p>
                   </footer>
                 </blockquote>
               </Box>
@@ -787,7 +787,7 @@ function Faq() {
             className="hyi-h1 mt-4 text-[36px] font-medium leading-[1.06] tracking-[-0.05em] md:text-[50px]"
           >
             <span className="hyi-white">Frequently asked</span>
-            <span className="block hyi-blue">questions about HYI.AI.</span>
+            <span className="block hyi-blue">questions about HYI</span>
           </h2>
         </Reveal>
 
@@ -834,7 +834,7 @@ function Closing() {
               href="/contact"
               className="group inline-flex items-center gap-3 rounded-full bg-white px-7 py-3.5 text-[16px] font-bold text-black transition hover:scale-[1.03]"
             >
-              Talk to HYI.AI
+              Talk to HYI
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
             <Link
@@ -845,7 +845,7 @@ function Closing() {
             </Link>
           </div>
 
-          <p className="hyi-h3 hyi-white mt-8">HYI.AI – Growing With Change. Moving Forward Together.</p>
+          <p className="hyi-h3 hyi-white mt-8">HYI– Growing With Change. Moving Forward Together.</p>
         </Reveal>
       </div>
     </section>

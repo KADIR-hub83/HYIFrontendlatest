@@ -711,7 +711,7 @@ export default function EntitySetupExpansionPage() {
 
               <p className="mt-2 max-w-[540px] hyi-p">
                 Instead of treating entity setup, hiring, governance and
-                operations as disconnected activities, HYI.AI brings them
+                operations as disconnected activities, HYI brings them
                 together into one coordinated expansion framework.
               </p>
 

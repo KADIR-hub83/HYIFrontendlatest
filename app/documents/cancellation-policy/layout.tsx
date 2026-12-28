@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "HYI.AI Cancellation Policy - Subscription & Service Terms",
+  title: "HYI Cancellation Policy - Subscription & Service Terms",
   description:
-    "Learn how to cancel HYI.AI services, subscriptions or accounts. Review timelines, refund conditions and cancellation procedures.",
+    "Learn how to cancel HYI services, subscriptions or accounts. Review timelines, refund conditions and cancellation procedures.",
 };
 
 export default function Layout({

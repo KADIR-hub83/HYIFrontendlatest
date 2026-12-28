@@ -165,7 +165,7 @@ export default function BusinessProcessServicesPage() {
               </h1>
 
               <p className="mx-auto mt-3 max-w-[680px] hyi-p">
-                Intelligent Global Operations · Delivered Through HYI.AI
+                Intelligent Global Operations · Delivered Through HYI
               </p>
 
               <div className="mx-auto mt-7 h-px w-[180px] bg-gradient-to-r from-transparent via-purple-400/50 to-transparent" />
@@ -274,7 +274,7 @@ export default function BusinessProcessServicesPage() {
               </h2>
 
               <p className="mt-2 max-w-[680px] hyi-p">
-                HYI.AI combines global talent, process expertise, intelligent
+                HYI combines global talent, process expertise, intelligent
                 automation, and GCC governance to create scalable business
                 operations aligned with your enterprise objectives.
               </p>

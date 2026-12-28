@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicePageClient from "@/components/section/footer-technology-pages/ServicePageClient";
 
 export const metadata: Metadata = {
-  title: "Integrate AI | HYI.AI",
+  title: "Integrate AI | HYI",
   description: "Embed AI into your existing products and workflows.",
 };
 

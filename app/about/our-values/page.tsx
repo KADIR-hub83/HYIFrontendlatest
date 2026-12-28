@@ -4,7 +4,7 @@ import Paras from "@/components/about/paras";
 import Reveal from "@/components/about/Reveal";
 import { values } from "@/components/data/aboutContent";
 
-export const metadata = { title: "Our Values | HYI.AI" };
+export const metadata = { title: "Our Values | HYI" };
 
 export default function OurValuesPage() {
   return (

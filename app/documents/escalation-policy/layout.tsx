@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "HYI.AI Escalation Policy - Structured Issue Resolution Process",
+  title: "HYI Escalation Policy - Structured Issue Resolution Process",
   description:
-    "Learn how HYI.AI addresses unresolved issues through a clear, tiered escalation process for Talents and Clients.",
+    "Learn how HYI addresses unresolved issues through a clear, tiered escalation process for Talents and Clients.",
 };
 
 export default function Layout({

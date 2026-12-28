@@ -335,7 +335,7 @@ export default function StrategyAdvisoryPage() {
             <div className="mx-auto h-px w-[190px] bg-gradient-to-r from-transparent via-purple-400/45 to-transparent" />
 
             <p className="mx-auto mt-2 max-w-[720px] hyi-p">
-              From market intelligence to operating model transformation, HYI.AI
+              From market intelligence to operating model transformation, HYI
               connects strategy with the capabilities required to execute it.
             </p>
 
