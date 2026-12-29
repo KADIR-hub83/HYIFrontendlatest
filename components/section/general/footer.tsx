@@ -324,9 +324,12 @@ export default function Footer() {
               </div>
 
               {/* Copyright */}
-              <p className="cursor-default text-sm font-normal text-dark_mode-100">
+              {/* <p className="cursor-default text-sm font-normal text-dark_mode-100">
                © {new Date().getFullYear()}-{new Date().getFullYear() + 1} Hire Too Infotech Private Limited (HYI)
-              </p>
+              </p> */}
+         <p className="cursor-default text-sm font-normal text-dark_mode-100">
+  Copyright © {new Date().getFullYear()} Hire Yoo infotech Private Limited (HYI)
+</p>
 
               {/* Social Links */}
               <ul className="flex items-center gap-4 lg:gap-8">

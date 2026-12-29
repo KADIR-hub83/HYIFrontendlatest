@@ -2285,6 +2285,15 @@ export default function HeroExperience({
           />
 
           {/* Content grid */}
+          {/* Bottom dark shadow — hides the third background card row */}
+<div
+  aria-hidden="true"
+  className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-36 sm:h-44 lg:h-18"
+  style={{
+    background:
+      "linear-gradient(to bottom, transparent 0%, rgba(5,3,10,0.45) 45%, rgba(5,3,10,0.85) 75%, #05030a 100%)",
+  }}
+/>
           <div className="relative z-10 mt-15 md:mt-30 grid w-full  gap-5 md:py-30 max-md:pt-30 lg:grid-cols-[1.15fr_1fr] lg:gap-12 lg:py-30">
             {/* LEFT */}
             <div className="w-full text-center lg:text-left">
@@ -2318,7 +2327,7 @@ export default function HeroExperience({
           </div>
         </div>
         {/* Talent carousel */}
-<div className="relative pt-10">
+<div className="relative max-md:pt-5">
   <h2
     className="hx-in mb-5 text-center text-2xl font-bold tracking-tight hyi-white sm:text-3xl"
     style={{ animationDelay: "150ms" }}
