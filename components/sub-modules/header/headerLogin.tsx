@@ -398,8 +398,8 @@ import CustomButton from "@/components/shared/customButton";
 import { ShimmerButton } from "@/components/shared/customShimmerButton";
 import { ChevronDown } from "lucide-react";
 
-const SIGNUP_URL = "https://hyi-nine.vercel.app/signup";
-const LOGIN_URL = "https://hyi-nine.vercel.app/login";
+const SIGNUP_URL = "https://auth.hyi.co.in/signup";
+const LOGIN_URL = "https://auth.hyi.co.in/login";
 const VIDEO_URL = "https://youtu.be/n7BQfAV28tg?feature=shared";
 
 export default function HeaderLogin() {
